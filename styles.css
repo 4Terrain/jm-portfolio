@@ -1,0 +1,389 @@
+
+/* General Page Styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+    background-color: #F7EDEF;
+    color: #542638;
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+/* Header and Navigation */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 15px 20px;
+    background-color: #542638;
+    color: #ffffff;
+}
+
+#teamname {
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus {
+    color: #D9A6B2;
+    text-decoration: underline;
+}
+
+/* Buttons and Project Link */
+
+button,
+.projects-link {
+    display: inline-block;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 4px;
+    background-color: #71394D;
+    color: #ffffff;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+button:hover,
+button:focus,
+.projects-link:hover,
+.projects-link:focus {
+    background-color: #542638;
+    text-decoration: underline;
+}
+
+header button {
+    background-color: #D6B77A;
+    color: #542638;
+}
+
+header button:hover,
+header button:focus {
+    background-color: #D9A6B2;
+    color: #542638;
+}
+
+/* Project Filters */
+
+#filterbuttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#filterbuttons button.active {
+    background-color: #D6B77A;
+    color: #542638;
+}
+
+/* Project Cards */
+
+#projectcontainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    min-height: 380px;
+    padding: 15px;
+    border: 1px solid #D9A6B2;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #542638;
+}
+
+.project-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.project-card h3 {
+    margin-bottom: 4px;
+}
+
+.project-author {
+    margin-top: 0;
+    font-weight: bold;
+}
+
+.category-tag {
+    display: inline-block;
+    align-self: flex-start;
+    margin: 0 0 8px;
+    padding: 3px 9px;
+    border-radius: 4px;
+    background-color: #F7EDEF;
+    color: #542638;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.project-card button {
+    align-self: flex-start;
+    margin-top: auto;
+}
+
+/* About Us and Profiles */
+
+.profiles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.profile {
+    flex: 1;
+    min-width: 250px;
+    padding: 15px;
+    text-align: center;
+}
+
+.profile img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Hidden Elements and Form Errors */
+
+.hidden {
+    display: none;
+}
+
+.error {
+    min-height: 1.2em;
+    margin: 0;
+    color: #cc0000;
+}
+
+#thankyou {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Skills and Experience Table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+th,
+td {
+    border: 1px solid #D9A6B2;
+    padding: 8px;
+    text-align: left;
+    overflow-wrap: anywhere;
+    vertical-align: top;
+}
+
+th:first-child,
+td:first-child {
+    min-width: 90px;
+}
+
+th {
+    background-color: #71394D;
+    color: #ffffff;
+}
+
+/* Contact Form */
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 8px;
+    border: 1px solid #D9A6B2;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid #71394D;
+}
+
+#messagecounter {
+    margin: 0;
+    font-size: 14px;
+    color: #71394D;
+}
+
+.direct-email {
+    margin-top: 25px;
+}
+
+/* Footer */
+
+footer {
+    padding: 20px;
+    text-align: center;
+    background-color: #542638;
+    color: #ffffff;
+}
+
+footer a {
+    margin: 0 8px;
+    color: #D6B77A;
+    text-decoration: none;
+}
+
+footer a:hover,
+footer a:focus {
+    color: #D9A6B2;
+    text-decoration: underline;
+}
+
+/* Dark Mode */
+
+body.dark {
+    background-color: #241820;
+    color: #F7EDEF;
+}
+
+body.dark .project-card,
+body.dark table {
+    background-color: #3D2934;
+    color: #F7EDEF;
+    border-color: #71394D;
+}
+
+body.dark .category-tag {
+    background-color: #542638;
+    color: #F7EDEF;
+}
+
+body.dark input,
+body.dark textarea {
+    background-color: #3D2934;
+    color: #ffffff;
+    border-color: #71394D;
+}
+
+body.dark #messagecounter {
+    color: #D9A6B2;
+}
+
+body.dark th {
+    background-color: #542638;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .profiles,
+    #projectcontainer {
+        flex-direction: column;
+    }
+
+    .profile {
+        min-width: 0;
+    }
+
+    .project-card {
+        width: 100%;
+    }
+
+    /* Stack table cells on mobile instead of creating horizontal page scrolling. */
+
+    table,
+    tbody,
+    tr,
+    td {
+        display: block;
+        width: 100%;
+    }
+
+    thead {
+        display: none;
+    }
+
+    tbody tr {
+        margin-bottom: 15px;
+        border: 1px solid #D9A6B2;
+    }
+
+    tbody td {
+        display: grid;
+        grid-template-columns: 110px minmax(0, 1fr);
+        gap: 10px;
+        border: none;
+        border-bottom: 1px solid #D9A6B2;
+    }
+
+    tbody td::before {
+        content: attr(data-label);
+        font-weight: bold;
+    }
+
+    tbody td:last-child {
+        border-bottom: none;
+    }
+}

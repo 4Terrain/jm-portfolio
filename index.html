@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> J/M | Our Portfolio </title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h2 id="teamname">J/M</h2>
+
+        <nav aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
+            <button id="darkmodebutton" type="button">Dark Mode</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h1>J/M | Our Portfolio</h1>
+            <p>
+                We are two Information Technology students at UMass Boston
+                showcasing our projects, technical skills, and academic experiences.
+            </p>
+            <a class="projects-link" href="#projects">View Our Projects</a>
+        </section>
+
+        <section id="about">
+            <h2>About Us</h2>
+
+            <div class="profiles">
+                <div class="profile">
+                    <img src="images/jonas.jpg" alt="Portrait of Jonas" width="200" height="200">
+                    <h3>Jonas</h3>
+                    <p>
+                        A fourth-year Information Technology student at UMass Boston
+                        pursuing the Computer Forensics track. Interested in digital
+                        investigations, cybersecurity, and understanding how technology
+                        works. Focused on developing practical technical skills and
+                        preparing for a career in the IT field.
+                    </p>
+                </div>
+
+                <div class="profile">
+                    <img src="images/mohamed.jpg" alt="Portrait of Mohamed" width="200" height="200">
+                    <h3>Mohamed</h3>
+                    <p>
+                        Also a fourth-year Information Technology student at UMass Boston
+                        pursuing the Computer Forensics track. Interested in computer
+                        security, digital systems, and exploring new technologies. Enjoys
+                        solving technical problems, learning new skills, and applying
+                        classroom knowledge through hands-on projects.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Our Projects</h2>
+            <p>
+                Here are four projects we have worked on throughout our
+                Information Technology coursework.
+            </p>
+
+            <div id="filterbuttons" aria-label="Filter projects">
+                <button type="button" class="active" data-category="all">All</button>
+                <button type="button" data-category="Web">Web</button>
+                <button type="button" data-category="Business">Business</button>
+            </div>
+
+            <div id="projectcontainer"></div>
+        </section>
+
+        <section id="skills">
+            <h2>Our Skills</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+                <li>Computer Forensics</li>
+                <li>Problem-Solving</li>
+            </ul>
+        </section>
+
+        <section id="experience">
+            <h2>Education &amp; Experience</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Where</th>
+                        <th>Role / Degree</th>
+                        <th>Dates</th>
+                        <th>What You Did</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td data-label="Name">Jonas</td>
+                        <td data-label="Where">UMass Boston</td>
+                        <td data-label="Role / Degree">Information Technology Student</td>
+                        <td data-label="Dates">2023 - Present</td>
+                        <td data-label="What You Did">Studying information technology and building skills in programming, computer systems, and technology.</td>
+                    </tr>
+
+                    <tr>
+                        <td data-label="Name">Jonas</td>
+                        <td data-label="Where">CVS</td>
+                        <td data-label="Role / Degree">Pharmacy Technician</td>
+                        <td data-label="Dates">2023 - Present</td>
+                        <td data-label="What You Did">Assist with prescription processing, organize medications, support pharmacy operations, and help customers.</td>
+                    </tr>
+
+                    <tr>
+                        <td data-label="Name">Mohamed</td>
+                        <td data-label="Where">UMass Boston</td>
+                        <td data-label="Role / Degree">Information Technology Student</td>
+                        <td data-label="Dates">2023 - Present</td>
+                        <td data-label="What You Did">Studying information technology while developing technical knowledge and problem-solving skills through coursework.</td>
+                    </tr>
+
+                    <tr>
+                        <td data-label="Name">Mohamed</td>
+                        <td data-label="Where">Whole Foods</td>
+                        <td data-label="Role / Degree">Bakery Associate</td>
+                        <td data-label="Dates">2023 - Present</td>
+                        <td data-label="What You Did">Prepare and package bakery products, maintain product displays, assist customers, and keep the bakery area clean and organized.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Have a question or want to connect? Send us a message.</p>
+
+            <form id="contactform" novalidate>
+                <div class="form-group">
+                    <label for="nameinput">Name</label>
+                    <input type="text" id="nameinput" name="name">
+                    <p id="nameerror" class="error"></p>
+                </div>
+
+                <div class="form-group">
+                    <label for="emailinput">Email</label>
+                    <input type="email" id="emailinput" name="email">
+                    <p id="emailerror" class="error"></p>
+                </div>
+
+                <div class="form-group">
+                    <label for="messageinput">Message</label>
+                    <textarea id="messageinput" name="message" maxlength="200"></textarea>
+                    <p id="messageerror" class="error"></p>
+                    <p id="messagecounter">0 / 200 characters</p>
+                </div>
+
+                <button type="submit">Send Message</button>
+            </form>
+
+            <div id="thankyou" class="hidden" aria-live="polite"></div>
+
+            <div class="direct-email">
+                <p><strong>Email us directly at:</strong></p>
+                <p>jonas.kambazza001@umb.edu</p>
+                <p>m.alishirdon001@umb.edu</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> J/M | Our Portfolio</p>
+        <p>Created by Jonas and Mohamed</p>
+
+        <div class="social-links">
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+    </footer>
+</body>
+</html>
